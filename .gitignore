@@ -110,3 +110,7 @@ output/*/index.html
 docs/_build
 public/
 web/
+
+# scraper outputs and logs (local data, can be large)
+scripts/*_output/
+scripts/*.log
